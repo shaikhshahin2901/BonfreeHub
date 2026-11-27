@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BONFREE HUB</string>
+    <string name="announcement_bar_text">Welcome to BONFREE HUB | Everyday Fashion. Great Value.</string>
+    <string name="hero_headline">STYLE FOR EVERYDAY.</string>
+    <string name="hero_subtitle">Discover clothing that fits your style, comfort and everyday life.</string>
+    <string name="cta_explore_men">Explore Men\'s Collection</string>
+    <string name="cta_explore_women">Explore Women\'s Collection</string>
+    <string name="rewards_headline">Every Purchase Brings You Closer to a Reward.</string>
+    <string name="rewards_description">Show your personal digital QR card at the BONFREE HUB billing counter on every purchase to collect loyalty stamps and unlock free everyday apparel &amp; vouchers.</string>
+    <string name="cta_join_rewards">JOIN REWARDS CLUB</string>
+    <string name="sample_catalog_notice">Sample Product • Preview Only (Ask in-store for live pricing &amp; stock)</string>
+    <string name="store_address_placeholder">Shop No. 14, Ground Floor, City Center Market Road, Main Bazaar (Store Address Placeholder)</string>
+    <string name="store_phone_placeholder">+91 98000 00000</string>
+    <string name="store_email_placeholder">care@bonfreehub.com</string>
+    <string name="store_instagram_handle">@bonfreehub</string>
+</resources>

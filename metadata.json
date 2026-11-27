@@ -1,0 +1,6 @@
+{
+  "name": "BONFREE HUB",
+  "description": "Everyday men's and women's clothing store and digital loyalty rewards app for BONFREE HUB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
